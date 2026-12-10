@@ -1,0 +1,58 @@
+{
+  "subjects": {
+    "ECE111": {
+      "units": 2.0,
+      "base": 0,
+      "weights": {
+        "Quizzes": 20,
+        "Performance Tasks": 30,
+        "Exams": 50
+      },
+      "tasks": [
+        {
+          "title": "CLO",
+          "cat": "Exams",
+          "total": 5.0,
+          "score": 5.0,
+          "due": "2026-12-10",
+          "done": true
+        },
+        {
+          "title": "LAB 4",
+          "cat": "Performance Tasks",
+          "total": 5.0,
+          "score": 5.0,
+          "due": "2026-12-09",
+          "done": true
+        },
+        {
+          "title": "DEFEND NGA MAKITA ANG TASK",
+          "cat": "Performance Tasks",
+          "total": 100.0,
+          "score": 100.0,
+          "due": "2026-12-11",
+          "done": true
+        }
+      ]
+    },
+    "IC1": {
+      "units": 3.0,
+      "base": 50,
+      "weights": {
+        "Quizzes": 20,
+        "Performance Tasks": 30,
+        "Exams": 50
+      },
+      "tasks": [
+        {
+          "title": "CLO3",
+          "cat": "Exams",
+          "total": 50.0,
+          "score": null,
+          "due": "2026-12-10",
+          "done": false
+        }
+      ]
+    }
+  }
+}
